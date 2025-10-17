@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Notes</title>
+    <link rel="stylesheet" href="/heading.css">
+</head>
+<style>
+    .reqbody {
+        position: absolute;
+        width: 95%;
+        height: 80%;
+        background-color: #ffff0247;
+    }
+
+    .notetit {
+        position: absolute;
+        font-size: 41px;
+        margin: 20px;
+        padding: 10px;
+        text-decoration: underline;
+        color: black;
+    }
+
+    .notecont {
+        position: absolute;
+        margin: 10px;
+        padding: 20px;
+        top: 90px;
+        font-size: 25px;
+        font-family: "Roboto", sans-serif;
+        color: black;
+    }
+</style>
+
+<body>
+    <div class="navbar">
+        <h1 class="heading">ZAMNotes</h1>
+        <ul class="navlist">
+            <a href="/" class="home">Home</a>
+            <a href="/about" class="about">About</a>
+        </ul>
+    </div>
+    <div class="reqbody">
+        <a class="notetit">
+            <%= note.title %>
+        </a>
+        <p class="notecont">
+            <%= note.content %>
+        </p>
+    </div>
+
+</body>
+
+</html>

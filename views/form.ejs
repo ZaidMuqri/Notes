@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="/heading.css">
+    <style>
+        .title {
+            margin: 10px;
+            height: 30px;
+            background-color: #ffff0247;
+            color: black;
+        }
+
+        .content {
+            margin: 10px;
+            height: 300px;
+            width: 500px;
+            display: block;
+            background-color: #ffff0247;
+            color: black;
+            border: 2px solid black;
+        }
+
+        .submit {
+            margin: 10px;
+            font-size: 15px;
+            padding: 5px;
+            width: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <%- include('partials/navbar') %>
+        <form action="/add" method="POST">
+            <input type="text" class="title" name="title" placeholder="You Note's Title..">
+
+            <textarea placeholder="Content..." name="content" class="content"></textarea>
+
+            <button type="submit" class="submit">Add Note</button>
+        </form>
+</body>
+
+</html>
